@@ -160,7 +160,7 @@
             background: url('Immagini/SalaInterna2.jpg') center/cover;
         }
         .hero-panel.hp-3 {
-            background: url('Immagini/IMG_1488.JPG') center/cover;
+            background: url('Immagini/Estiva.jpg') center/cover;
         }
 
         .hero-inner {
@@ -704,113 +704,114 @@
         .prenota-cta { margin-top: 2.5rem; }
 
         /* ── Eventi del Venerdì ── */
-        #eventi {
-            background: var(--burgundy-deep);
-            color: var(--cream);
-            text-align: center;
-        }
-        #eventi .section-title { color: var(--cream); }
-        #eventi .section-lead { color: rgba(245,239,230,0.85); }
+#eventi {
+    background: var(--burgundy-deep);
+    color: var(--cream);
+    text-align: center;
+}
+#eventi .section-title { color: var(--cream); }
+#eventi .section-lead { color: rgba(245,239,230,0.85); }
 
-        .eventi-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 2.5rem;
-            max-width: 1000px;
-            margin: 2.8rem auto 0;
-        }
+.eventi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 440px));
+    justify-content: center;
+    gap: 2.5rem;
+    max-width: 1000px;
+    margin: 2.8rem auto 0;
+}
 
-        .evento-card {
-            background: rgba(245,239,230,0.06);
-            border: 1px solid rgba(245,239,230,0.12);
-            border-radius: 8px;
-            padding: 1.4rem 1.5rem 1.8rem;
-            text-align: left;
-            display: flex;
-            flex-direction: column;
-            gap: 0.7rem;
-            transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
-            cursor: pointer;
-            position: relative;
-        }
-        .evento-card:hover {
-            transform: translateY(-6px);
-            border-color: var(--red);
-            box-shadow: 0 18px 40px rgba(0,0,0,0.35);
-        }
-        .evento-card::after {
-            content: "Clicca per ingrandire";
-            position: absolute;
-            top: 1.6rem;
-            right: 1.6rem;
-            background: rgba(193,18,31,0.92);
-            color: var(--cream);
-            font-size: 0.72rem;
-            font-weight: 700;
-            letter-spacing: 0.04em;
-            text-transform: uppercase;
-            padding: 0.35rem 0.6rem;
-            border-radius: 3px;
-            pointer-events: none;
-            opacity: 0;
-            transform: translateY(-4px);
-            transition: opacity 0.25s, transform 0.25s;
-        }
-        .evento-card:hover::after {
-            opacity: 1;
-            transform: translateY(0);
-        }
+.evento-card {
+    background: rgba(245,239,230,0.06);
+    border: 1px solid rgba(245,239,230,0.12);
+    border-radius: 8px;
+    padding: 1.4rem 1.5rem 1.8rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.7rem;
+    transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+    cursor: pointer;
+    position: relative;
+}
+.evento-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--red);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.35);
+}
+.evento-card::after {
+    content: "Clicca per ingrandire";
+    position: absolute;
+    top: 1.6rem;
+    right: 1.6rem;
+    background: rgba(193,18,31,0.92);
+    color: var(--cream);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 0.35rem 0.6rem;
+    border-radius: 3px;
+    pointer-events: none;
+    opacity: 0;
+    transform: translateY(-4px);
+    transition: opacity 0.25s, transform 0.25s;
+}
+.evento-card:hover::after {
+    opacity: 1;
+    transform: translateY(0);
+}
 
-        .evento-img {
-            width: 100%;
-            aspect-ratio: 4 / 5;
-            object-fit: contain;
-            object-position: center;
-            background: rgba(0,0,0,0.25);
-            border-radius: 6px;
-            margin-bottom: 1.2rem;
-            border: 1px solid rgba(245,239,230,0.12);
-            box-shadow: 0 8px 24px rgba(0,0,0,0.25);
-            display: block;
-        }
+.evento-img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: contain;
+    object-position: center;
+    background: rgba(0,0,0,0.25);
+    border-radius: 6px;
+    margin-bottom: 1.2rem;
+    border: 1px solid rgba(245,239,230,0.12);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    display: block;
+}
 
-        .evento-date {
-            display: inline-block;
-            background: var(--red);
-            color: var(--cream);
-            font-weight: 700;
-            font-size: 0.8rem;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            padding: 0.35rem 0.7rem;
-            border-radius: 2px;
-            align-self: flex-start;
-        }
-        .evento-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            color: var(--cream);
-            margin: 0.2rem 0;
-        }
-        .evento-desc { font-size: 1rem; opacity: 0.88; line-height: 1.6; }
-        .evento-time { font-size: 0.85rem; color: var(--red); font-weight: 600; letter-spacing: 0.05em; }
+.evento-date {
+    display: inline-block;
+    background: var(--red);
+    color: var(--cream);
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 0.35rem 0.7rem;
+    border-radius: 2px;
+    align-self: center;
+}
+.evento-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--cream);
+    margin: 0.2rem 0;
+}
+.evento-desc { font-size: 1rem; opacity: 0.88; line-height: 1.6; }
+.evento-time { font-size: 0.85rem; color: var(--red); font-weight: 600; letter-spacing: 0.05em; }
 
-        @media (max-width: 900px) {
-            .eventi-grid { max-width: 720px; gap: 1.8rem; }
-            .evento-title { font-size: 1.4rem; }
-        }
-        @media (max-width: 560px) {
-            .eventi-grid { grid-template-columns: 1fr; max-width: 420px; }
-            .evento-card { padding: 1.2rem 1.1rem 1.6rem; }
-            .evento-img { aspect-ratio: 4 / 5; }
-            .evento-card::after {
-                font-size: 0.65rem;
-                top: 1.2rem;
-                right: 1.2rem;
-                padding: 0.25rem 0.5rem;
-            }
-        }
-
+@media (max-width: 900px) {
+    .eventi-grid { max-width: 720px; gap: 1.8rem; }
+    .evento-title { font-size: 1.4rem; }
+}
+@media (max-width: 560px) {
+    .eventi-grid { grid-template-columns: 1fr; max-width: 420px; }
+    .evento-card { padding: 1.2rem 1.1rem 1.6rem; }
+    .evento-img { aspect-ratio: 4 / 5; }
+    .evento-card::after {
+        font-size: 0.65rem;
+        top: 1.2rem;
+        right: 1.2rem;
+        padding: 0.25rem 0.5rem;
+    }
+}
         /* ── Lightbox locandine eventi: elegante + navigazione ── */
         .lightbox {
             position: fixed;
@@ -1185,7 +1186,7 @@
 
             <div class="zz-row">
                 <div class="zz-media">
-                    <img src="Immagini/IMG_2363.JPG" alt="La Sala del Camino Da Mì">
+                    <img src="Immagini/IMG_2363.jpg" alt="La Sala del Camino Da Mì">
                 </div>
                 <div class="zz-text">
                     <h3>La Sala del Camino</h3>
@@ -1330,18 +1331,16 @@
         <h2 class="section-title">Eventi del Fine Settimana</h2>
         <p class="section-lead">Ogni weekend alla pizzeria Da Mì ci sono serate speciali: musica dal vivo e degustazioni per accompagnare la tua pizza. Tieni d'occhio questa locandina per i prossimi appuntamenti.</p>
 
-        <!-- Slot locandina unico -->
-        <div class="locandina-slot">
-            <div class="locandina-inner">
-                <span class="loc-top">✦ Pizzeria Da Mì presenta ✦</span>
-                <span class="loc-icon">🎶</span>
-                <h3 class="loc-title">Il palco<br>si sta scaldando</h3>
-                <p class="loc-sub">Al momento non ci sono eventi in programma</p>
-                <div class="loc-divider"></div>
-                <p class="loc-text">Nuove serate di musica dal vivo e degustazioni sono in arrivo. Torna a trovarci presto: il prossimo weekend da ricordare potrebbe essere proprio il tuo.</p>
-                <span class="loc-foot">Stay tuned · Seguici per non perderti nulla</span>
+        <div class="eventi-grid">
+            <div class="evento-card" role="button" tabindex="0" aria-label="Apri Calendario Dicembre" title="Clicca per aprire la locandina">
+                <img class="evento-img" src="Locandine/CalendarioDicembre.JPG" alt="Locandina Long henry Band" loading="lazy">
+                <span class="evento-date">Calendario Dicembre</span>
+                <h3 class="evento-title"> Calendario Dicembre</h3>
+                <p class="evento-desc">Ecco qui il nostro calendario di tutto il mese di Dicembre!!!</p>
+                <span class="evento-time">Vi aspettiamo</span>
             </div>
         </div>
+
         <style>
             .locandina-slot { max-width: 420px; margin: 2.5rem auto 0; aspect-ratio: 3/4; padding: 10px; border-radius: 6px;
                 background: linear-gradient(135deg,#f0c674,#a82630 50%,#f0c674); box-shadow: 0 25px 60px rgba(0,0,0,0.45); transform: rotate(-1.5deg); transition: transform .4s ease; }
